@@ -14,7 +14,9 @@
 ![Firebase](https://img.shields.io/badge/Firebase-Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Vercel](https://img.shields.io/badge/Vercel-Deploy-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-11_tests-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-[![CI/CD](https://img.shields.io/github/actions/workflow/status/scientist-ayat-engineer/lumi-chatbot/ci-cd.yml?branch=main&style=for-the-badge&label=CI%2FCD&logo=githubactions&logoColor=white)](https://github.com/scientistayat-engineer/lumi-chatbot/actions)
+[![CI/CD](https://img.shields.io/github/actions/workflow/status/scientist-ayat-engineer/lumi-chatbot/ci-cd.yml?branch=main&style=for-the-badge&label=CI%2FCD&logo=githubactions&logoColor=white)](https://github.com/scientist-ayat-engineer/lumi-chatbot/actions)
+
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Open_Lumi-38E1FF?style=for-the-badge)](https://lumi-chatbot-mu.vercel.app)
 
 <img src="docs/screenshot.png" alt="Lumi chat interface" width="900">
 
@@ -86,7 +88,7 @@ lumi-chatbot/
 **You need:** Python 3.12 and a [Groq API key](https://console.groq.com).
 
 ```bash
-git clone https://github.com/scientistayat-engineer/lumi-chatbot.git
+git clone https://github.com/scientist-ayat-engineer/lumi-chatbot.git
 cd lumi-chatbot
 python -m venv .venv
 .venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
