@@ -18,7 +18,8 @@ jobs:
       - run: pytest -v
   deploy:
     needs: test
-    if: github.event_name == 'push'
+    # Deploy only from the repository that holds the Vercel secrets
+    if: github.event_name == 'push' && github.repository == 'scientist-ayat-engineer/lumi-chatbot'
     runs-on: ubuntu-latest
     env:
       VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
